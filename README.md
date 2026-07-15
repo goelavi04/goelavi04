@@ -1,14 +1,11 @@
 # Aviral Goel
 
-### AI/ML Engineer — Speech AI, Agentic Systems & Applied Deep Learning
+**AI/ML Engineer** — Speech AI, Agentic Systems & Applied Deep Learning
+Final-year B.Tech in Artificial Intelligence & Data Science, KJ Somaiya College of Engineering (CGPA: 9.1/10)
 
-![](https://img.shields.io/badge/Final%20Year-KJ%20Somaiya%20College%20of%20Engineering-1a1a2e?style=flat-square)
-![](https://img.shields.io/badge/Focus-Speech%20AI%20%7C%20Agentic%20Systems%20%7C%20Anomaly%20Detection-1a1a2e?style=flat-square)
-![](https://img.shields.io/badge/Status-Open%20to%20Internships%20%26%20Full--Time%20Roles-1a1a2e?style=flat-square)
+Speech & TTS research intern at Jio Platforms, evaluating and deploying zero-shot voice cloning systems across 11 Indic languages. Currently working on GPU/HPC infrastructure at Yotta Data Services. I build production ML systems spanning speech synthesis, multi-agent LLM orchestration, anomaly detection, and financial risk modeling.
 
-Currently building multi-agent code review systems, real-time anomaly detection pipelines, and agentic AI workflows.
-
-[LinkedIn](https://linkedin.com/in/aviral-goel04) · [Email](mailto:aviral.goel@somaiya.edu) · [LeetCode](https://leetcode.com/u/YOUR_LEETCODE_HANDLE/)
+[LinkedIn](https://linkedin.com/in/aviral-goel04) · [Email](mailto:aviral.goel@somaiya.edu)
 
 ---
 
@@ -37,20 +34,29 @@ Currently building multi-agent code review systems, real-time anomaly detection 
 ## Focus Areas
 
 **Speech & Agentic AI**
-Zero-shot voice cloning, multi-agent LLM orchestration with LangGraph, and production ML pipelines.
+Zero-shot voice cloning and emotion-aware multilingual TTS; multi-agent LLM orchestration using LangGraph, including a four-agent automated code review system with parallel fan-out architecture and dual local/cloud inference.
 
 **Anomaly & Risk Systems**
-Real-time anomaly detection and graph-based risk simulation across infrastructure and financial systems.
+Real-time anomaly detection for infrastructure security (EV charging networks) and graph-based systemic risk simulation for financial systems using Graph Attention Networks.
 
 ---
 
 ## Selected Projects
 
-- **StockSage** — Full-stack AI-powered Indian stock market platform with LLM-driven portfolio analysis
-- **EV Charging Anomaly Detection** — Anomaly detection framework for EV charging infrastructure security
-- **MultiCodeReviewAgent** — Multi-agent LLM system for automated code review
-- **ResiliNet** — Graph Attention Network-based financial systemic risk simulator
-- **Driver Drowsiness Detection** — Real-time computer vision system for driver safety
+**StockSage**
+Full-stack AI-powered Indian stock market platform — 30 FastAPI endpoints, LLM-driven portfolio assistant (Groq LLaMA 3.3 70B), FinBERT-based sentiment analysis, and automated Buy/Hold/Sell recommendations.
+
+**MultiCodeReviewAgent**
+Multi-agent AI system for automated code review, orchestrating four specialized LLM agents (Security, Style, Logic, Judge) via LangGraph's parallel fan-out architecture, with local (Ollama) and cloud (Groq) dual inference.
+
+**ResiliNet — Financial Systemic Risk Simulator**
+Graph-based financial risk simulator using Graph Attention Networks to model interbank cascade failures across a 50-node network, achieving 23% higher prediction accuracy over baseline. Built for a hackathon.
+
+**EV Charging Anomaly Detection**
+Anomaly detection framework (Isolation Forest, LSTM, Autoencoder) identifying irregular patterns across 1,000+ simulated EV charging transactions at 94% detection accuracy.
+
+**Driver Drowsiness Detection**
+Real-time computer vision system using Mediapipe Face Mesh and calibrated Eye Aspect Ratio thresholds, achieving 92% detection accuracy and 95% precision with sub-second alert response.
 
 ---
 
@@ -58,4 +64,4 @@ Real-time anomaly detection and graph-based risk simulation across infrastructur
 
 [LinkedIn](https://linkedin.com/in/aviral-goel04) · [Email](mailto:aviral.goel@somaiya.edu)
 
-Open to AI/ML engineering internships, full-time roles, and collaborations.
+Open to AI/ML engineering internships, full-time roles, and research collaborations.
